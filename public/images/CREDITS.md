@@ -2,9 +2,7 @@
 
 Real photographs from [Unsplash](https://unsplash.com), used under the [Unsplash licence](https://unsplash.com/license)
 (free for commercial use, no permission needed). The two by the Centre for Ageing Better are also in the public domain.
-Cropped to the shape needed; none is used on another NYMO site.
-
-The photos below are chosen but not added yet. A page shows a photo once all its sizes are in this folder.
+Cropped to the shape needed, with small device maker names painted out; none is used on another NYMO site.
 
 | File | Photographer | Link |
 |---|---|---|

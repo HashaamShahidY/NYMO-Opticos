@@ -3,7 +3,7 @@
    Amber is kept for "Coming soon" tags only, so --accent (small highlights) is a light iris here.
    Right and left eye each have a colour AND a line style, and are always named in words. */
 :root{
-  --font:var(--font-atkinson),"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif; /* next/font self-hosts Atkinson Hyperlegible Next */
+  --font:var(--font-atkinson),"Atkinson Hyperlegible","Atkinson Fallback",system-ui,-apple-system,"Segoe UI",sans-serif; /* next/font self-hosts Atkinson Hyperlegible Next */
 
   --navy:#17324D;          /* headings, footer, dark bands */
   --navy-deep:#0D1C33;     /* hero / footer depth */
@@ -46,3 +46,7 @@
 @media (max-width:760px){
   :root{ --h1:34px; --h2:28px; --h3:20px; --body:17px; --section:56px; }
 }
+
+/* Arial, sized to match the site font, so nothing moves when the site font arrives */
+@font-face{font-family:"Atkinson Fallback";font-weight:400 500;src:local("Arial"),local("ArialMT");size-adjust:100.1%;ascent-override:97.9%;descent-override:32.0%;line-gap-override:0%}
+@font-face{font-family:"Atkinson Fallback";font-weight:600 800;src:local("Arial Bold"),local("Arial-BoldMT");size-adjust:102.7%;ascent-override:95.4%;descent-override:31.2%;line-gap-override:0%}

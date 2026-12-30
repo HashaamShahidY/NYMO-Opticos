@@ -151,6 +151,8 @@ p a[href^="tel:"],.topbar a,.verify-help a,.call a{padding-block:4px}
 .hero.has-photo .orb{display:none}
 .hero.has-photo::before{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;z-index:3;background:linear-gradient(90deg,transparent,rgba(198,196,255,.6),transparent)}
 @media (min-width:1181px){.hero.has-photo .hero-visual{align-self:end}}
+/* Wide screens: the photo is taller, so lift it to keep the surgeon’s face above the record */
+@media (min-width:1600px){.hero-photo picture{max-width:1140px;top:-54px}}
 @media (min-width:1181px) and (max-width:1320px){.hero-grid{gap:36px;grid-template-columns:minmax(0,460px) minmax(0,1fr)}}
 @media (max-width:1180px){
   .hero-grid{grid-template-columns:minmax(0,1fr);gap:36px;min-height:0;padding-block:48px 60px}
