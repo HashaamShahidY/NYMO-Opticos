@@ -1,0 +1,17 @@
+{
+  "/": "ophthalmology software",
+  "/ophthalmology-emr/": "ophthalmology EMR",
+  "/ophthalmic-imaging/": "ophthalmic imaging software",
+  "/medical-retina-injection-clinics/": "injection clinic software",
+  "/glaucoma-monitoring/": "glaucoma monitoring software",
+  "/cataract-surgery-software/": "cataract surgery software",
+  "/refractive-surgery-software/": "refractive surgery software",
+  "/surgical-outcomes-audit/": "surgical outcomes",
+  "/ophthalmology-practice-management/": "ophthalmology practice management",
+  "/ophthalmology-billing-payments/": "ophthalmology billing",
+  "/patient-portal-clinic-websites/": "patient portal",
+  "/ai-business-management/": "AI scribe",
+  "/security-compliance-integrations/": "security and integrations",
+  "/pricing/": "ophthalmology software pricing",
+  "/book-a-demo/": "book a demo"
+}
