@@ -4,7 +4,7 @@ svg.inl{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-r
 picture{display:block}
 picture img{display:block;width:100%;height:100%;object-fit:cover}
 a[href^="tel:"]{white-space:nowrap}
-p a[href^="tel:"],.topbar a,.verify-help a,.call a{padding-block:4px}
+p a[href^="tel:"],.topbar a,.call a{padding-block:4px}
 .btn[disabled]{opacity:.65;cursor:progress}
 .center-link{text-align:center;margin-top:32px}
 .nav>div.open .mega{transition:opacity .18s,transform .18s var(--ease),visibility 0s}
@@ -620,3 +620,6 @@ p a[href^="tel:"],.topbar a,.verify-help a,.call a{padding-block:4px}
 
 /* Footer legal links: at least 24px tall to tap (WCAG 2.5.8) */
 .legal li a{display:inline-flex;align-items:center;min-height:24px}
+
+/* The title sits straight above the fields */
+.form-card>h2{margin-bottom:20px}

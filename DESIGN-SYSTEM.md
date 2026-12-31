@@ -117,3 +117,5 @@ in one place for every site.
 - No close-up eyeballs, laser beams, blurred-to-sharp effects, robots or generic doctor photos.
 - Scans, drawings and fields are drawn illustrations and say so. Patients are made up and say so.
 - Overdue and urgent states always have words and an icon.
+- The forms have no highlighted note (NYMO, 31 December 2026). That the site is not for patients, and not to send patient
+  details, is in the terms and privacy policy.

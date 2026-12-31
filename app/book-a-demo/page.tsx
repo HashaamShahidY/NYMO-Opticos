@@ -24,7 +24,7 @@ export default function BookDemo() {
           <p className="lead rise r2">Tell us what you treat and where you work. We will show you a referral, a two-eye assessment, surgical planning, consent, the operation record and the outcome.</p>
           <ul className="tick-chips rise r3">{["Consultants and clinics", "Hospitals and groups", "Made-up patients only", "UK-based team"].map((t) => <li key={t}><Icon name="check" />{t}</li>)}</ul>
           <ol className="next-steps rise r3">
-            <li><span><b>Send your details</b>Four fields. We may send a code to check your phone and email.</span></li>
+            <li><span><b>Send your details</b>Four fields and one tick box. No codes to enter.</span></li>
             <li><span><b>We call you</b>A member of our UK team calls to find a time that suits you.</span></li>
             <li><span><b>Your demo</b>We follow one made-up patient through Opticos, and answer questions about your devices, sites and data.</span></li>
           </ol>

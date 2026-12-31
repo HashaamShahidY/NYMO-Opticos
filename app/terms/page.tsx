@@ -39,7 +39,7 @@ const SECTIONS: LegalSection[] = [
       <li>make sure they are correct</li>
       <li>leave out any information about patients.</li>
     </ul>
-    <p>We may send a code to your phone or email to check that it is yours. Sending a request does not commit you to buying anything, and does not commit us to supply.</p>
+    <p>We check that your contact details are in the right form and that the request comes from a person. Sending a request does not commit you to buying anything, and does not commit us to supply.</p>
   </> },
   { id: "acceptable-use", h: "Using the site fairly", body: <>
     <p>You must not:</p>
@@ -81,5 +81,5 @@ const SECTIONS: LegalSection[] = [
 ];
 
 export default function Terms() {
-  return <LegalPage path="/terms/" h1="Terms and conditions" intro={intro} updated="30 December 2026" sections={SECTIONS} />;
+  return <LegalPage path="/terms/" h1="Terms and conditions" intro={intro} updated="31 December 2026" sections={SECTIONS} />;
 }
